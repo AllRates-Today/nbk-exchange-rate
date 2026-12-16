@@ -32,58 +32,58 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by National Bank of Kazakhstan — 48 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by National Bank of Kazakhstan — 48 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KZT | reference | 128.08 |
-| AMD | KZT | reference | 1.318 |
-| AUD | KZT | reference | 305.67 |
-| AZN | KZT | reference | 277.53 |
-| BRL | KZT | reference | 81.84 |
-| BYN | KZT | reference | 155.35 |
-| CAD | KZT | reference | 326.92 |
-| CHF | KZT | reference | 544.2 |
-| CNY | KZT | reference | 70.29 |
-| CZK | KZT | reference | 20.67 |
-| DKK | KZT | reference | 67.72 |
-| EGP | KZT | reference | 8.68 |
-| EUR | KZT | reference | 506.16 |
-| GBP | KZT | reference | 606.22 |
-| GEL | KZT | reference | 184.04 |
-| HKD | KZT | reference | 60.06 |
-| HUF | KZT | reference | 1.376 |
-| IDR | KZT | reference | 0.02556 |
-| ILS | KZT | reference | 142.09 |
-| INR | KZT | reference | 5.1 |
-| IRR | KZT | reference | 0.000234 |
-| JPY | KZT | reference | 2.9 |
-| KGS | KZT | reference | 5.38 |
-| KRW | KZT | reference | 0.3545 |
-| KWD | KZT | reference | 1518.92 |
-| MDL | KZT | reference | 25.4 |
-| MNT | KZT | reference | 0.1304 |
-| MXN | KZT | reference | 23.6 |
-| MYR | KZT | reference | 112.78 |
-| NOK | KZT | reference | 47.12 |
-| OMR | KZT | reference | 1221.88 |
-| PKR | KZT | reference | 1.7 |
-| PLN | KZT | reference | 113.45 |
-| QAR | KZT | reference | 129.34 |
-| RON | KZT | reference | 94.67 |
-| RUB | KZT | reference | 5.66 |
-| SAR | KZT | reference | 125.3 |
-| SEK | KZT | reference | 44.9 |
-| SGD | KZT | reference | 362.3 |
-| THB | KZT | reference | 13.81 |
-| TJS | KZT | reference | 51.19 |
-| TRY | KZT | reference | 9.18 |
-| UAH | KZT | reference | 10.37 |
-| USD | KZT | reference | 470.41 |
-| UZS | KZT | reference | 0.0387 |
-| VND | KZT | reference | 0.01806 |
-| XDR | KZT | reference | 628.21 |
-| ZAR | KZT | reference | 26.82 |
+| AED | KZT | reference | 127.29 |
+| AMD | KZT | reference | 1.308 |
+| AUD | KZT | reference | 301.18 |
+| AZN | KZT | reference | 275.82 |
+| BRL | KZT | reference | 81.04 |
+| BYN | KZT | reference | 154.24 |
+| CAD | KZT | reference | 324.06 |
+| CHF | KZT | reference | 538.8 |
+| CNY | KZT | reference | 69.8 |
+| CZK | KZT | reference | 20.51 |
+| DKK | KZT | reference | 67.17 |
+| EGP | KZT | reference | 8.62 |
+| EUR | KZT | reference | 502.12 |
+| GBP | KZT | reference | 600.06 |
+| GEL | KZT | reference | 182.91 |
+| HKD | KZT | reference | 59.69 |
+| HUF | KZT | reference | 1.365 |
+| IDR | KZT | reference | 0.02539 |
+| ILS | KZT | reference | 139.28 |
+| INR | KZT | reference | 5.08 |
+| IRR | KZT | reference | 0.000232 |
+| JPY | KZT | reference | 2.89 |
+| KGS | KZT | reference | 5.35 |
+| KRW | KZT | reference | 0.349 |
+| KWD | KZT | reference | 1508.62 |
+| MDL | KZT | reference | 25.25 |
+| MNT | KZT | reference | 0.1296 |
+| MXN | KZT | reference | 23.63 |
+| MYR | KZT | reference | 111.9 |
+| NOK | KZT | reference | 46.33 |
+| OMR | KZT | reference | 1214.37 |
+| PKR | KZT | reference | 1.69 |
+| PLN | KZT | reference | 112.47 |
+| QAR | KZT | reference | 128.55 |
+| RON | KZT | reference | 94.02 |
+| RUB | KZT | reference | 5.65 |
+| SAR | KZT | reference | 124.55 |
+| SEK | KZT | reference | 44.29 |
+| SGD | KZT | reference | 359.49 |
+| THB | KZT | reference | 13.76 |
+| TJS | KZT | reference | 50.65 |
+| TRY | KZT | reference | 9.12 |
+| UAH | KZT | reference | 10.31 |
+| USD | KZT | reference | 467.52 |
+| UZS | KZT | reference | 0.0385 |
+| VND | KZT | reference | 0.01795 |
+| XDR | KZT | reference | 622.5 |
+| ZAR | KZT | reference | 26.63 |
 
 </details>
 
